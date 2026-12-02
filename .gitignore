@@ -1,0 +1,10 @@
+# Ignore personal credentials
+**/secrets.h
+
+# Ignore IDE / build artifacts
+.vscode/
+.pio/
+build/
+*.hex
+*.bin
+*.elf
