@@ -44,3 +44,6 @@ Proof-of-Concept embedded IoT device acquiring real-time **Heart Rate (BPM)** an
 
 ### n8n AI & Telemetry Workflow
 ![n8n Workflow](docs/n8n_workflow.png)
+
+## Technical Report
+For full system design, experimental validation against a reference oximeter, and AI workflow details, see the [Technical Report (French, PDF)](docs/technical_report_fr.pdf).
