@@ -31,7 +31,16 @@ Proof-of-Concept embedded IoT device acquiring real-time **Heart Rate (BPM)** an
 3. Duplicate `src/esp32_medical_iot/secrets.example.h`, rename it to `src/esp32_medical_iot/secrets.h`, and enter your Wi-Fi credentials and n8n webhook URL.
 4. Flash `src/esp32_medical_iot/esp32_medical_iot.ino` to the ESP32 and open the Serial Monitor at **115200 baud**.
 
-## Demo
-<!-- Uncomment after adding your photos to the docs/ folder -->
-<!-- ![Hardware Setup](docs/hardware_setup.jpg) -->
-<!-- ![n8n Workflow](docs/n8n_workflow.png) -->
+## System Architecture & Demo
+
+### Architecture Overview
+![System Architecture](docs/architecture.png)
+
+### Hardware Prototype (ESP32 + MAX30102)
+![Hardware Setup](docs/hardware_setup.png)
+
+### Raw PPG Signal Acquisition (Arduino Serial Plotter)
+![PPG Signal](docs/ppg_signal.png)
+
+### n8n AI & Telemetry Workflow
+![n8n Workflow](docs/n8n_workflow.png)
